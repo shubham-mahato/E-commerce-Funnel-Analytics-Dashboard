@@ -1,25 +1,55 @@
-## Maven Fuzzy Factory E-commerce Analytics ##
-### Introduction ###
-Maven Fuzzy Factory is a fictional toy company, running an online shop. The objective was to act as an eCommerce Database Analyst to help
-stakeholders (CEO, product manager, marketing manager...) understand business health and provide actionable recommendations.
+#  NeoKart – E-commerce Analytics  
 
-### The Goal ###
-- Analyze and optimize marketing channels, measure and test website conversion performance for improving bid strategy
-- Use data to understand the impact of new product launches
-- Analyze most-viewed pages and landing page performance, and use conversion funnel analysis to understand how many users continue/abondon at each step
-- Analyze seasonality and business patterns to help the company maximize efficiency and anticipate future trends
-- Analyze customer behavior to understand which products users are most likely to purchase together for better cross-selling and upselling
+##  Introduction  
+NeoKart is a **fictional e-commerce company** that operates an online shopping platform.  
+The aim of this project is to act as an **E-commerce Data Analyst**, helping key stakeholders (CEO, Product Manager, Marketing Team, etc.) understand business health and provide **data-driven insights** for growth.  
 
-### ER Diagram ###
-![Database ERD](https://github.com/mingyuan9/PortfolioProject/blob/main/ERD.png)
+---
 
-### Database Description ### 
-  - website_sessions table
-    - utm parameters(utm_source/utm_campaign/utm_content) are associated with paid traffic   
-  - website_pageviews table
-  - products
-  - orders
-    - primary_product_id column: each order has a primary product
-  - order_items
-    - is_primary_item BINARY column: if an item is the primary item, then it's 1, if an item is cross-selling item added in cart page, then it's 0
-  - order_item_refunds
+##  Project Goals  
+-  **Marketing Optimization** → Analyze and optimize marketing channels, measure conversion performance, and improve ad spend strategy.  
+-  **Product Performance** → Assess how new product launches affect sales and revenue.  
+-  **Conversion Funnel Analysis** → Identify where customers drop off in the funnel by studying landing pages, product views, cart additions, and checkout steps.  
+-  **Seasonality & Trends** → Detect seasonal patterns and forecast demand to improve inventory planning and efficiency.  
+-  **Customer Behavior Analysis** → Understand purchase combinations to boost **cross-selling** and **upselling** opportunities.  
+
+---
+
+##  Database Schema  
+
+### **Tables Overview**
+- **website_sessions**  
+  - Stores user session data and UTM parameters (`utm_source`, `utm_campaign`, `utm_content`) for traffic attribution.  
+- **website_pageviews**  
+  - Logs user interactions with each page on the website.  
+- **products**  
+  - Product catalog with details of items available for sale.  
+- **orders**  
+  - Records all purchases.  
+  - `primary_product_id` → identifies the main purchased product.  
+- **order_items**  
+  - Lists items in each order.  
+  - `is_primary_item` → `1` for main product, `0` for cross-sell/upsell items.  
+- **order_item_refunds**  
+  - Tracks refunded products linked to orders.  
+
+
+---
+
+##  Tools & Skills Used  
+- **SQL** → Data extraction and analysis  
+- **Python (Pandas, Matplotlib/Seaborn)** → Data cleaning and visualization  
+- **Excel / Google Sheets** → Quick reporting and trend analysis  
+- **Analytics Techniques** → Funnel analysis, cohort analysis, customer segmentation  
+- **Business Insights** → Translating analytics into actionable strategies  
+
+---
+
+##  Example Analyses  
+✔️ Identify top-performing marketing campaigns and their ROI  
+✔️ Funnel drop-off analysis (sessions → product views → add to cart → purchase)  
+✔️ Product cross-sell patterns (which products are often bought together)  
+✔️ Seasonality in order volumes (monthly and quarterly trends)  
+✔️ Impact of discounts and promotions on conversion rates  
+
+---
